@@ -1,0 +1,24 @@
+{
+ "date": "library-v02",
+ "vo": {
+  "bm": [
+   "Tak reti SPSS? Tak perlu.",
+   "Tak sempat belajar? Tak perlu.",
+   "Deadline esok? Masih sempat.",
+   "KajiStat AI. Statistik tesis, jadi mudah.",
+   "KajiStat AI. Cuba sekarang, link di bio."
+  ],
+  "en": [
+   "No idea how to use SPSS? No need.",
+   "No time to learn? No need.",
+   "Due tomorrow? Still on time.",
+   "KajiStat AI. Thesis statistics, simplified.",
+   "KajiStat AI. Try it now, link in bio."
+  ]
+ },
+ "vo_voice": {
+  "name": "Kore",
+  "emotion": "santai",
+  "speed": 1.0
+ }
+}

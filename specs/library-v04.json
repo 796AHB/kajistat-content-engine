@@ -1,0 +1,22 @@
+{
+ "date": "library-v04",
+ "vo": {
+  "bm": [
+   "Dulu berjam-jam. Kini, beberapa minit.",
+   "Tiada perisian untuk dipasang. Tiada tutorial panjang. Jadual APA 7, siap.",
+   "Hanya pelayar web. Di mana-mana.",
+   "KajiStat AI. Cuba sekarang, link di bio."
+  ],
+  "en": [
+   "Before, hours. Now, minutes.",
+   "No software to install. No long tutorials. APA 7 tables, done.",
+   "Just a web browser. Anywhere.",
+   "KajiStat AI. Try it now, link in bio."
+  ]
+ },
+ "vo_voice": {
+  "name": "Kore",
+  "emotion": "santai",
+  "speed": 1.0
+ }
+}

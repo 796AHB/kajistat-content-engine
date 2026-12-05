@@ -1,0 +1,20 @@
+{
+ "date": "library-v08",
+ "vo": {
+  "bm": [
+   "Bahasa Melayu, atau English.",
+   "Satu laporan, dalam dua bahasa.",
+   "KajiStat AI. Cuba sekarang, link di bio."
+  ],
+  "en": [
+   "English, or Bahasa Melayu.",
+   "One report, in two languages.",
+   "KajiStat AI. Try it now, link in bio."
+  ]
+ },
+ "vo_voice": {
+  "name": "Kore",
+  "emotion": "santai",
+  "speed": 1.0
+ }
+}

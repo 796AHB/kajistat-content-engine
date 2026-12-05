@@ -1,0 +1,22 @@
+{
+ "date": "library-v10",
+ "vo": {
+  "bm": [
+   "Lebih tiga belas ujian statistik.",
+   "Semuanya tanpa sebarang kod.",
+   "Setiap keputusan, ditafsir sepenuhnya.",
+   "KajiStat AI. Cuba sekarang, link di bio."
+  ],
+  "en": [
+   "More than thirteen statistical tests.",
+   "All with zero code.",
+   "Every result, fully interpreted.",
+   "KajiStat AI. Try it now, link in bio."
+  ]
+ },
+ "vo_voice": {
+  "name": "Kore",
+  "emotion": "santai",
+  "speed": 1.0
+ }
+}

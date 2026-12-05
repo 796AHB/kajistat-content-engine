@@ -1,0 +1,22 @@
+{
+ "date": "library-v09",
+ "vo": {
+  "bm": [
+   "Dibina untuk membantu, bukan menggantikan kau.",
+   "Peringatan integriti akademik, dalam setiap laporan.",
+   "Kau semak. Kau faham. Kau tulis.",
+   "KajiStat AI. Cuba sekarang, link di bio."
+  ],
+  "en": [
+   "Built to help, not to replace you.",
+   "An academic integrity reminder, in every report.",
+   "You review. You understand. You write.",
+   "KajiStat AI. Try it now, link in bio."
+  ]
+ },
+ "vo_voice": {
+  "name": "Kore",
+  "emotion": "santai",
+  "speed": 1.0
+ }
+}

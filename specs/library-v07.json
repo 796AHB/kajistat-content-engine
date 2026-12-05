@@ -1,0 +1,22 @@
+{
+ "date": "library-v07",
+ "vo": {
+  "bm": [
+   "Excel masuk. Bab 4 keluar.",
+   "Fail Excel atau CSV dibaca secara automatik.",
+   "Dibaca, disusun, dan dianalisis.",
+   "KajiStat AI. Cuba sekarang, link di bio."
+  ],
+  "en": [
+   "Excel in. Chapter 4 out.",
+   "Excel and CSV files, read automatically.",
+   "Read, organised, and analysed.",
+   "KajiStat AI. Try it now, link in bio."
+  ]
+ },
+ "vo_voice": {
+  "name": "Kore",
+  "emotion": "santai",
+  "speed": 1.0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "date": "library-v03",
+ "vo": {
+  "bm": [
+   "Penyelia tanya, kenapa ujian t?",
+   "Dengan KajiStat AI, setiap ujian ada sebabnya.",
+   "Jadi kau bersedia untuk setiap soalan.",
+   "KajiStat AI. Cuba sekarang, link di bio."
+  ],
+  "en": [
+   "Your supervisor asks, why a t test?",
+   "With KajiStat AI, every test has a reason.",
+   "So you are ready for every question.",
+   "KajiStat AI. Try it now, link in bio."
+  ]
+ },
+ "vo_voice": {
+  "name": "Kore",
+  "emotion": "santai",
+  "speed": 1.0
+ }
+}

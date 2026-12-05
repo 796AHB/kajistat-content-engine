@@ -1,0 +1,22 @@
+{
+ "date": "library-v06",
+ "vo": {
+  "bm": [
+   "Ditolak, atau gagal ditolak?",
+   "Keputusan hipotesis diterangkan dengan jelas.",
+   "Nilai r, p dan saiz kesan, dalam bahasa akademik.",
+   "KajiStat AI. Cuba sekarang, link di bio."
+  ],
+  "en": [
+   "Reject, or fail to reject?",
+   "Your hypothesis decisions, explained clearly.",
+   "r, p and effect size, in academic language.",
+   "KajiStat AI. Try it now, link in bio."
+  ]
+ },
+ "vo_voice": {
+  "name": "Kore",
+  "emotion": "santai",
+  "speed": 1.0
+ }
+}

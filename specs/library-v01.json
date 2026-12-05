@@ -1,0 +1,22 @@
+{
+ "date": "library-v01",
+ "vo": {
+  "bm": [
+   "Bab 4 kau? Selesai.",
+   "Dari data mentah ke dapatan, dalam beberapa minit.",
+   "Empat langkah sahaja. Satu klik.",
+   "KajiStat AI. Cuba sekarang, link di bio."
+  ],
+  "en": [
+   "Chapter 4? Done.",
+   "From raw data to findings, in minutes.",
+   "Just four steps. One click.",
+   "KajiStat AI. Try it now, link in bio."
+  ]
+ },
+ "vo_voice": {
+  "name": "Kore",
+  "emotion": "santai",
+  "speed": 1.0
+ }
+}
