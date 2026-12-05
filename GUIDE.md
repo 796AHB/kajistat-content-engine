@@ -37,6 +37,23 @@ Mac cannot be reached, still render without VO, send the pack, and say VO and sc
 9. Append a line to `content-log.md`, then commit and push (`git add specs content-log.md && git commit -m "content <date>" && git push`).
 10. After the owner replies "ok" (this needs his Mac reachable; if it is not, say so and wait for his next message) (or approves with changes): handle every row of `plan.md` through Chrome: a future slot is scheduled at its time, a past slot is published now. Facebook Page and Instagram: Meta Business Suite composer (the two are linked; choose the accounts per row), turn on "Set date and time". Threads: composer, More, Schedule. TikTok: TikTok Studio upload, Schedule, "Everyone". Decline every "Boost" offer. Then post the approved replies. Finish with a short table of what was scheduled where.
 
+## Launch week (overrides the normal plan on these dates)
+
+Teaser 1 was posted on 5 Dec 2026, 8:30 pm, on all four platforms.
+
+| Date | Photo slot | Threads chain | Video slot |
+|---|---|---|---|
+| Sun 6 Dec | `launch/KajiStat-Teaser-2-Tanpa-SPSS.png` (caption below) | Chain 1 (BM, "5 kesilapan SPSS") from the Threads doc | library V02, language per plan.md |
+| Mon 7 Dec | `launch/KajiStat-Teaser-3-Segera.png` (caption below) | Chain 2 (EN, "Which test should I use?") | new daily video |
+| Tue 8 Dec | normal daily photo | Chain 3 (BM, launch) | library V01 (BM) = launch video |
+| Wed 9 Dec | normal | Chain 4 (EN, APA 7 templates) | new daily video |
+| Thu 10 Dec | normal | Chain 5 (BM, viva) | new daily video |
+
+The five chains are in the owner's doc "KajiStat AI — 5 Rantaian Threads" (https://claude.ai/artifact/EJeJxeWLCyTw6oMJN3uGNU); if you cannot open it, write a chain on the same topic yourself. Teaser captions:
+- Teaser 2: "Tanpa SPSS. 👀 / No SPSS. Just answers.\n\n2 hari lagi. 2 days to go.\n#tesis #spss #bab4 #postgraduatemalaysia"
+- Teaser 3: "KajiStat AI. Bab 4. Selesai. / Chapter 4. Done.\n\nEsok. Tomorrow. 🔔 Follow supaya tak terlepas.\n#tesis #spss #bab4 #postgraduatemalaysia"
+On Tue 8 Dec, also reply to every "BAB 4" / "CH 4" comment on Teaser 1 (drafts, approved with the pack).
+
 ## Library videos (one a week)
 
 `library/` holds 20 finished videos (V01–V10, BM and EN) with VO and Pixabay music, plus their captions
