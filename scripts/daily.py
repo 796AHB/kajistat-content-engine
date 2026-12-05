@@ -21,15 +21,20 @@ CREDIT = {'bm': 'Muzik: "%s" oleh Tanner Helland (CC BY 4.0)', 'en': 'Music: "%s
 END = {'bm': ['end', 3.6, {'theme': 'dark', 'lang': 'bm'}], 'en': ['end', 3.6, {'theme': 'dark', 'lang': 'en'}]}
 VO_LEAD, VO_TAIL = 0.35, 0.9          # silence before the VO starts / after it ends (seconds)
 MUSIC_UNDER_VO = 0.16                 # music gain while the VO plays (about -16 dB)
+CLIP_LEAD, CLIP_TAIL = 0.25, 0.45    # per-scene VO: gap before the clip starts / after it ends
 
 
 def wav_dur(p):
     return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p]))
 
 
-def scenes(lang, spec, vo_dur=None):
+def scenes(lang, spec, vo_dur=None, clips=None):
     sc = [list(s) for s in spec[lang]['video']]
     if not sc or sc[-1][0] != 'end': sc.append(list(END[lang]))
+    if clips:                                   # one VO clip per scene: each scene lasts at least its clip
+        for s, c in zip(sc, clips):
+            if c: s[1] = round(max(s[1], CLIP_LEAD + wav_dur(c) + CLIP_TAIL), 2)
+        return sc
     if vo_dur:
         need = VO_LEAD + vo_dur + VO_TAIL
         body = sum(d for k, d, _ in sc if k != 'end'); end = sum(d for k, d, _ in sc if k == 'end')
@@ -58,8 +63,23 @@ def sheet(sc, path):
     s.save(path, quality=85)
 
 
-def mix(sil, music, vo, out):
+def mix(sil, music, vo, out, sc=None, clips=None):
     """Video + music, with the VO on top and the music ducked under it."""
+    if clips and any(clips):
+        t = 0; ins = []; spans = []
+        for (k, d, kw), c in zip(sc, clips):
+            if c:
+                st = t + CLIP_LEAD; ins.append((c, st)); spans.append((st - 0.15, st + wav_dur(c) + 0.2))
+            t += d
+        cond = '+'.join('between(t,%.2f,%.2f)' % sp for sp in spans)
+        fc = "[1:a]volume='if(gt(%s,0),%.3f,1)':eval=frame[m];" % (cond, MUSIC_UNDER_VO)
+        for i, (c, st) in enumerate(ins):
+            ms = int(st * 1000); fc += '[%d:a]aresample=48000,adelay=%d|%d[v%d];' % (i + 2, ms, ms, i)
+        fc += '[m]' + ''.join('[v%d]' % i for i in range(len(ins))) + 'amix=inputs=%d:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]' % (len(ins) + 1)
+        cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-i', sil, '-i', music]
+        for c, _ in ins: cmd += ['-i', c]
+        cmd += ['-filter_complex', fc, '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-shortest', out]
+        subprocess.run(cmd, check=True); return
     if not vo:
         cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-i', sil, '-i', music, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                '-c:a', 'aac', '-b:a', '256k', '-shortest', out]
@@ -79,7 +99,14 @@ def main():
     date, slug = spec['date'], spec['slug']
     out = os.path.join(ROOT, 'work', 'out', date); os.makedirs(out, exist_ok=True)
     vo = {l: (os.path.join(vodir, l + '.wav') if vodir and os.path.exists(os.path.join(vodir, l + '.wav')) else None) for l in ('bm', 'en')}
-    sc_all = {l: scenes(l, spec, wav_dur(vo[l]) if vo[l] else None) for l in ('bm', 'en')}
+    clips = {}
+    for l in ('bm', 'en'):
+        n = len(spec[l]['video']) + (0 if spec[l]['video'] and spec[l]['video'][-1][0] == 'end' else 1)
+        cs = [os.path.join(vodir, '%s_%02d.wav' % (l, i)) if vodir else None for i in range(1, n + 1)]
+        cs = [c if c and os.path.exists(c) else None for c in cs]
+        clips[l] = cs if any(cs) else None
+        if clips[l]: vo[l] = 'clips'
+    sc_all = {l: scenes(l, spec, wav_dur(vo[l]) if vo[l] and vo[l] != 'clips' else None, clips[l]) for l in ('bm', 'en')}
     jobs = []
     for lang in ('bm', 'en'):
         sc = sc_all[lang]
@@ -103,7 +130,7 @@ def main():
         sil = TMP + vid + '_sil.mp4'
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', sil], check=True)
         mp4 = os.path.join(out, 'KajiStat-%s-%s-%s.mp4' % (lang.upper(), date, slug))
-        mix(sil, wav, vo[lang], mp4)
+        mix(sil, wav, vo[lang] if vo[lang] != 'clips' else None, mp4, sc, clips[lang])
         L = spec[lang]
         vo_note = ('\n' + ('Suara: SuaraMelayu AI (suara AI)' if lang == 'bm' else 'Voice: SuaraMelayu AI (AI voice)')) if vo[lang] else ''
         caps.append('\n## %s\n\n### Video caption\n```\n%s\n%s%s\n%s\n```\n\n### Photo caption\n```\n%s\n%s\n```\n' % (
