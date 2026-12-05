@@ -20,3 +20,4 @@
 | Date | Concept | Music | Opener theme | Device |
 |---|---|---|---|---|
 | 2026-12-05 (sample) | Reliability: α = .88. Baik. / Good. | Faith v0 | dark | phone (b_alpha) |
+| 2026-12-05 | Post-hoc: Tiga kumpulan. Yang mana berbeza? / Three groups. Which ones differ? (ANOVA + Levene/Welch + Bonferroni; poster hero_laptop) | Deeper v2 | light | laptop (d_anova) |

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-05",
+  "slug": "ANOVA-PostHoc",
+  "concept": "One-way ANOVA across 3+ groups with Levene, Welch and Bonferroni post-hoc: which groups differ",
+  "music": {"track": "Deeper", "variant": 2},
+  "bm": {
+    "video": [
+      ["type", 3.0, {"theme": "light", "lines": [["Tiga kumpulan.", 150, "fg", 0.15, "SemiBold"], ["Yang mana berbeza?", 96, "grad", 0.9, "SemiBold"]]}],
+      ["device", 5.6, {"theme": "dark", "lines": [["ANOVA sehala.", 92, "fg", 0.1], ["Dengan post-hoc.", 84, "grad", 0.6]],
+                       "device": "laptop", "shot": "d_anova.jpg", "s0": 0, "s1": 520, "st": 1.4, "sd": 3.6, "dy": 1120, "size": 1000}],
+      ["type", 2.8, {"theme": "light", "lines": [["Levene. Welch.", 110, "fg", 0.15], ["Bonferroni.", 110, "fg", 0.7], ["Semuanya dalam satu laporan.", 48, "sec", 1.3, "Medium"]]}]
+    ],
+    "poster": {"template": "hero_laptop", "theme": "light", "lines": [["Kumpulan mana?", 104, "grad", "SemiBold"], ["ANOVA, dengan post-hoc.", 64, "fg"]],
+               "sub": "ANOVA sehala, ujian Levene dan perbandingan Bonferroni dalam jadual APA 7.", "link": "Ketahui lebih lanjut", "shot": "d_anova.jpg", "scroll": 520, "dy": 1060},
+    "caption_video": "Tiga kumpulan. Yang mana berbeza?\nKajiStat AI menjalankan ANOVA sehala, menyemak kehomogenan varians dengan ujian Levene (beserta Welch ANOVA) dan membuat perbandingan post-hoc Bonferroni. Semuanya dalam jadual APA 7 dengan dapatan Bab 4 yang boleh anda semak.\nLangganan kini dibuka.",
+    "caption_poster": "Kumpulan mana yang berbeza?\nANOVA sehala, ujian Levene dan perbandingan post-hoc Bonferroni, lengkap dalam jadual APA 7.\nkajistat.web.app",
+    "hashtags": "#KajiStatAI #tesis #ANOVA #Bab4"
+  },
+  "en": {
+    "video": [
+      ["type", 3.0, {"theme": "light", "lines": [["Three groups.", 150, "fg", 0.15, "SemiBold"], ["Which ones differ?", 96, "grad", 0.9, "SemiBold"]]}],
+      ["device", 5.6, {"theme": "dark", "lines": [["One-way ANOVA.", 92, "fg", 0.1], ["With post-hoc.", 84, "grad", 0.6]],
+                       "device": "laptop", "shot": "d_anova_en.jpg", "s0": 0, "s1": 520, "st": 1.4, "sd": 3.6, "dy": 1120, "size": 1000}],
+      ["type", 2.8, {"theme": "light", "lines": [["Levene. Welch.", 110, "fg", 0.15], ["Bonferroni.", 110, "fg", 0.7], ["All in one report.", 48, "sec", 1.3, "Medium"]]}]
+    ],
+    "poster": {"template": "hero_laptop", "theme": "light", "lines": [["Which groups?", 108, "grad", "SemiBold"], ["ANOVA, with post-hoc.", 64, "fg"]],
+               "sub": "One-way ANOVA, Levene's test and Bonferroni comparisons in APA 7 tables.", "link": "Learn more", "shot": "d_anova_en.jpg", "scroll": 520, "dy": 1060},
+    "caption_video": "Three groups. Which ones differ?\nKajiStat AI runs one-way ANOVA, checks equal variances with Levene's test (plus Welch ANOVA) and runs Bonferroni post-hoc comparisons. All in APA 7 tables, with Chapter 4 findings for you to review.\nSubscriptions now open.",
+    "caption_poster": "Which groups actually differ?\nOne-way ANOVA, Levene's test and Bonferroni post-hoc comparisons, complete in APA 7 tables.\nkajistat.web.app",
+    "hashtags": "#KajiStatAI #thesis #ANOVA #Chapter4"
+  }
+}
