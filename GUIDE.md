@@ -37,6 +37,14 @@ Mac cannot be reached, still render without VO, send the pack, and say VO and sc
 9. Append a line to `content-log.md`, then commit and push (`git add specs content-log.md && git commit -m "content <date>" && git push`).
 10. After the owner replies "ok" (this needs his Mac reachable; if it is not, say so and wait for his next message) (or approves with changes): handle every row of `plan.md` through Chrome: a future slot is scheduled at its time, a past slot is published now. Facebook Page and Instagram: Meta Business Suite composer (the two are linked; choose the accounts per row), turn on "Set date and time". Threads: composer, More, Schedule. TikTok: TikTok Studio upload, Schedule, "Everyone". Decline every "Boost" offer. Then post the approved replies. Finish with a short table of what was scheduled where.
 
+## Library videos (one a week)
+
+`library/` holds 20 finished videos (V01–V10, BM and EN) with VO and Pixabay music, plus their captions
+(`Caption-KajiStat-BM.md`, `Caption-KajiStat-EN.md`). Every **Sunday**, do not render a new video: use the next
+library video not yet listed in `content-log.md`, in the language `plan.md` gives for the video, with its caption
+from the library caption file. Everything else that day (photo, Threads chain) is made as usual. Log it as
+"library V0x" in `content-log.md`.
+
 ## Posting schedule (MYT; in `scripts/plan.py`)
 
 | Slot | Weekday | Weekend | Platforms |
