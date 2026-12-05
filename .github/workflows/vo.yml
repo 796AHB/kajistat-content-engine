@@ -1,0 +1,37 @@
+name: Voice-over
+# Generates per-scene VO clips with SuaraMelayu AI for any spec pushed with a "vo" key,
+# and commits them to vo/<date>/ so the daily run can mix them in. No owner computer needed.
+on:
+  push:
+    paths: ['specs/*.json']
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: 'Spec file, e.g. specs/2026-12-07.json'
+        required: true
+permissions:
+  contents: write
+concurrency: vo
+jobs:
+  vo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Generate clips
+        run: |
+          set -e
+          if [ -n "${{ github.event.inputs.spec }}" ]; then specs="${{ github.event.inputs.spec }}";
+          else specs=$(git diff --name-only HEAD~1 HEAD -- 'specs/*.json' || true); fi
+          for s in $specs; do
+            [ -f "$s" ] || continue
+            python3 -c "import json,sys; sys.exit(0 if json.load(open('$s')).get('vo') else 1)" || continue
+            d=$(python3 -c "import json; print(json.load(open('$s'))['date'])")
+            python3 -u tools/vo.py --spec "$s" "vo/$d"
+          done
+      - name: Commit clips
+        run: |
+          git config user.name "kajistat-vo-bot"; git config user.email "actions@users.noreply.github.com"
+          git add vo || true
+          git diff --cached --quiet || (git commit -m "vo: clips [skip ci]" && git push)
