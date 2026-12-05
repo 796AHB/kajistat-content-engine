@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-05",
+  "slug": "Kebolehpercayaan-Alpha",
+  "concept": "Reliability (Cronbach's alpha) is computed and interpreted per construct",
+  "music": {"track": "Faith", "variant": 0},
+  "bm": {
+    "video": [
+      ["type", 2.8, {"theme": "dark", "lines": [["α = .88", 220, "grad", 0.2, "SemiBold"], ["Baik.", 96, "fg", 1.0, "SemiBold"]]}],
+      ["device", 5.6, {"theme": "light", "lines": [["Kebolehpercayaan.", 84, "fg", 0.1], ["Diukur. Ditafsir.", 84, "grad", 0.5]],
+                       "device": "phone", "shot": "b_alpha.jpg", "s0": 0, "s1": 420, "st": 1.4, "sd": 3.6}],
+      ["type", 2.6, {"theme": "light", "lines": [["Setiap konstruk.", 96, "fg", 0.15], ["Setiap item.", 96, "sec", 0.7]]}]
+    ],
+    "poster": {"template": "hero_phone", "theme": "light", "lines": [["α = .88", 150, "grad"], ["Kebolehpercayaan, ditafsir.", 64, "fg"]],
+               "sub": "Cronbach's alpha untuk setiap konstruk, lengkap dengan korelasi item-total.", "link": "Ketahui lebih lanjut", "shot": "b_alpha.jpg", "scroll": 0},
+    "caption_video": "α = .88. Baik.\nKebolehpercayaan setiap konstruk, diukur dan ditafsir untuk anda.",
+    "caption_poster": "Kebolehpercayaan, ditafsir.\nCronbach's alpha untuk setiap konstruk, lengkap dengan korelasi item-total.\nkajistat.web.app",
+    "hashtags": "#KajiStatAI #tesis #cronbachalpha"
+  },
+  "en": {
+    "video": [
+      ["type", 2.8, {"theme": "dark", "lines": [["α = .88", 220, "grad", 0.2, "SemiBold"], ["Good.", 96, "fg", 1.0, "SemiBold"]]}],
+      ["device", 5.6, {"theme": "light", "lines": [["Reliability.", 92, "fg", 0.1], ["Measured. Interpreted.", 80, "grad", 0.5]],
+                       "device": "phone", "shot": "b_alpha_en.jpg", "s0": 0, "s1": 420, "st": 1.4, "sd": 3.6}],
+      ["type", 2.6, {"theme": "light", "lines": [["Every construct.", 96, "fg", 0.15], ["Every item.", 96, "sec", 0.7]]}]
+    ],
+    "poster": {"template": "hero_phone", "theme": "light", "lines": [["α = .88", 150, "grad"], ["Reliability, interpreted.", 68, "fg"]],
+               "sub": "Cronbach's alpha for every construct, with item-total correlations.", "link": "Learn more", "shot": "b_alpha_en.jpg", "scroll": 0},
+    "caption_video": "α = .88. Good.\nReliability for every construct, measured and interpreted for you.",
+    "caption_poster": "Reliability, interpreted.\nCronbach's alpha for every construct, with item-total correlations.\nkajistat.web.app",
+    "hashtags": "#KajiStatAI #thesis #cronbachalpha"
+  }
+}
