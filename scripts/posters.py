@@ -26,8 +26,12 @@ def link(c, theme, y, text):
     if text: put(c, txt(text + '  ›', 34, 'Medium', THEMES[theme]['link']), PW_ / 2, y)
 
 
-def mark(c, theme, y=PH_ - 70):
-    put(c, wordmark(40, theme), PW_ / 2, y)
+def mark(c, theme, y=PH_ - 72):
+    put(c, lockup(52, theme), PW_ / 2, y)
+
+
+def brand_top(c, theme):
+    put(c, lockup(40, theme), PW_ / 2, 56)
 
 
 def hero_phone(s):
@@ -105,7 +109,8 @@ def cta(s):
     g = Image.new('RGBA', (1000, 1000), (0, 0, 0, 0))
     ImageDraw.Draw(g).ellipse((200, 300, 800, 700), fill=(120, 80, 230, 90))
     put(c, g.filter(ImageFilter.GaussianBlur(140)), PW_ / 2, 600)
-    put(c, wordmark(150, t), PW_ / 2, 520)
+    put(c, icon(190), PW_ / 2, 330)
+    put(c, wordmark(140, t), PW_ / 2, 525)
     put(c, txt(s.get('tagline', a_), 52, 'Medium', th['sec']), PW_ / 2, 650)
     put(c, txt(s.get('headline', b_), 56, 'SemiBold', th['fg']), PW_ / 2, 860)
     put(c, txt('kajistat.web.app  ›', 44, 'Medium', th['link']), PW_ / 2, 945)
@@ -117,4 +122,7 @@ TEMPLATES = dict(hero_phone=hero_phone, hero_laptop=hero_laptop, two_phones=two_
 
 
 def render_poster(spec, path):
-    TEMPLATES[spec['template']](spec).convert('RGB').save(path, optimize=True)
+    c = TEMPLATES[spec['template']](spec)
+    if spec['template'] not in ('text', 'qa', 'cta'):
+        brand_top(c, spec.get('theme', 'dark'))
+    c.convert('RGB').save(path, optimize=True)

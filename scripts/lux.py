@@ -56,7 +56,7 @@ def txt(text, size, w='SemiBold', color=(29, 29, 31), grad=False, track=None):
 
 
 def wrap(text, size, maxw, w='Medium', color=(110, 110, 115), lh=1.28, align='c'):
-    f = font(w, size); words = text.split(); lines = []; cur = ''
+    f = font(w, size); words = text.split(' '); lines = []; cur = ''
     for wd in words:
         tr = (cur + ' ' + wd).strip()
         if f.getlength(tr) <= maxw or not cur: cur = tr
@@ -202,6 +202,29 @@ def wordmark(size, theme):
     return im
 
 
+# ---------- brand mark (Trend K) ----------
+ICON_DIR = os.path.join(ROOT, 'assets', 'brand')
+
+
+@functools.lru_cache(None)
+def icon(size):
+    src = 'kajistat-favicon-48.png' if size <= 40 else 'kajistat-icon-1024.png'
+    im = Image.open(os.path.join(ICON_DIR, src)).convert('RGBA')
+    return im.resize((int(size), int(size)), Image.LANCZOS)
+
+
+@functools.lru_cache(None)
+def lockup(h, theme):
+    """icon + wordmark, h = icon height"""
+    ic = icon(h)
+    wm = wordmark(int(h * 0.62), theme)
+    gap = int(h * 0.30)
+    im = Image.new('RGBA', (ic.width + gap + wm.width, max(ic.height, wm.height)), (0, 0, 0, 0))
+    im.alpha_composite(ic, (0, (im.height - ic.height) // 2))
+    im.alpha_composite(wm, (ic.width + gap, (im.height - wm.height) // 2 - int(h * 0.02)))
+    return im
+
+
 # ---------- video scenes ----------
 W, H = 1080, 1920
 
@@ -269,8 +292,9 @@ def sc_end(t, c, theme='dark', lang='bm'):
     g = Image.new('RGBA', (900, 900), (0, 0, 0, 0))
     ImageDraw.Draw(g).ellipse((200, 250, 700, 650), fill=(120, 80, 230, 70))
     put(c, g.filter(ImageFilter.GaussianBlur(120)), W / 2, 860, alpha=eo(prog(t, 0, 1.5)))
-    rise(c, wordmark(124, theme), W / 2, 820, t, 0.15, 1.0)
-    rise(c, txt(a_, 50, 'Medium', th['sec']), W / 2, 940, t, 0.5, 1.0)
+    rise(c, icon(210), W / 2, 625, t, 0.0, 1.0)
+    rise(c, wordmark(124, theme), W / 2, 830, t, 0.2, 1.0)
+    rise(c, txt(a_, 50, 'Medium', th['sec']), W / 2, 948, t, 0.5, 1.0)
     rise(c, txt(b_, 46, 'SemiBold', th['fg']), W / 2, 1180, t, 1.1, 1.0)
     rise(c, txt('kajistat.web.app  ›', 44, 'Medium', th['link']), W / 2, 1255, t, 1.4, 1.0)
 

@@ -19,6 +19,8 @@ You are producing **one day** of premium social content for **KajiStat AI** (kaj
 
 ## Brand and design rules (Apple-style, premium)
 
+- Logo: the "Trend K" icon and lockup in `assets/brand/` (also the `kajistat-brand` skill if it is available). The end card and posters place it automatically: `lockup()` at the top of hero posters, at the foot of text/qa posters, and a large icon on the cta poster and video end card. Never redraw, recolour or stretch it.
+
 - Lots of empty space. Short, declarative lines that end with a period. Examples: "Bab 4. Selesai." / "Chapter 4. Done."
 - Use **one** gradient phrase (`"grad"`) per scene at most. Other kinds are `"fg"` (primary) and `"sec"` (grey).
 - Themes: `light` (#F5F5F7) and `dark` (#000). Alternate between scenes within a video.
