@@ -1,0 +1,30 @@
+name: Music library
+# Downloads the Pixabay tracks listed in music/tracks.json into music/pixabay/ (Pixabay Content License).
+on:
+  push:
+    paths: ['music/tracks.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request
+          os.makedirs('music/pixabay', exist_ok=True)
+          for t in json.load(open('music/tracks.json')):
+              out = 'music/pixabay/%s.mp3' % t['name']
+              if os.path.exists(out) and os.path.getsize(out) > 100000: continue
+              req = urllib.request.Request(t['url'], headers={'User-Agent': 'Mozilla/5.0', 'Referer': t['page']})
+              data = urllib.request.urlopen(req, timeout=120).read()
+              open(out, 'wb').write(data); print('OK', out, len(data)); time.sleep(2)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "kajistat-music-bot"; git config user.email "actions@users.noreply.github.com"
+          git add music/pixabay
+          git diff --cached --quiet || (git commit -m "music: Pixabay tracks [skip ci]" && git push)
