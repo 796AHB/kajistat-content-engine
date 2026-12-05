@@ -11,12 +11,6 @@ python3 -c "import PIL, numpy" 2>/dev/null || pip install --break-system-package
 python3 -c "import librosa" 2>/dev/null || pip install --break-system-packages -q librosa
 mkdir -p work/shots && cp shots/*.jpg work/shots/   # pre-captured app screens (demo data)
 
-echo "[2/2] music (Tanner Helland, CC BY 4.0)"
-if [ ! -d work/music/free-music ]; then
-  git clone -q --depth 1 --filter=blob:none --sparse https://github.com/tannerhelland/free-music.git work/music/free-music
-  ( cd work/music/free-music && git sparse-checkout set --no-cone \
-      "/mp3/Deeper.mp3" "/mp3/Syntheticity.mp3" "/mp3/Familiar Roads.mp3" "/mp3/Daybreak.mp3" \
-      "/mp3/Leaving Millie (live piano).mp3" "/mp3/Faith.mp3" "/mp3/Destiny.mp3" "/mp3/Crossroads.mp3" "/LICENSE.md" )
-fi
-ls work/music/free-music/mp3
+echo "[2/2] music (Pixabay, in music/pixabay/)"
+ls music/pixabay
 echo "SETUP OK"

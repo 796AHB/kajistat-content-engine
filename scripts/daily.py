@@ -17,7 +17,8 @@ from posters import render_poster
 import pickmusic
 import plan as planmod
 
-CREDIT = {'bm': 'Muzik: "%s" oleh Tanner Helland (CC BY 4.0)', 'en': 'Music: "%s" by Tanner Helland (CC BY 4.0)'}
+CREDIT = {'bm': 'Muzik: "%s" oleh %s (Pixabay)', 'en': 'Music: "%s" by %s (Pixabay)'}
+TRACKS = {t['name']: t for t in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'music', 'tracks.json')))}
 END = {'bm': ['end', 3.6, {'theme': 'dark', 'lang': 'bm'}], 'en': ['end', 3.6, {'theme': 'dark', 'lang': 'en'}]}
 VO_LEAD, VO_TAIL = 0.35, 0.9          # silence before the VO starts / after it ends (seconds)
 MUSIC_UNDER_VO = 0.16                 # music gain while the VO plays (about -16 dB)
@@ -134,7 +135,7 @@ def main():
         L = spec[lang]
         vo_note = ('\n' + ('Suara: SuaraMelayu AI (suara AI)' if lang == 'bm' else 'Voice: SuaraMelayu AI (AI voice)')) if vo[lang] else ''
         caps.append('\n## %s\n\n### Video caption\n```\n%s\n%s%s\n%s\n```\n\n### Photo caption\n```\n%s\n%s\n```\n' % (
-            'Bahasa Melayu' if lang == 'bm' else 'English', L['caption_video'].strip(), CREDIT[lang] % track.replace(' (live piano)', ''),
+            'Bahasa Melayu' if lang == 'bm' else 'English', L['caption_video'].strip(), CREDIT[lang] % (track, TRACKS.get(track, {}).get('artist', 'Pixabay')),
             vo_note, L.get('hashtags', '#KajiStatAI'), L['caption_poster'].strip(), L.get('hashtags', '#KajiStatAI')))
         print(mp4, round(dur, 1), 's  music', track, round(float(start), 1), ' VO' if vo[lang] else '')
     open(os.path.join(out, 'captions.md'), 'w').write(''.join(caps))

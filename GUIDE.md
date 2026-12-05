@@ -147,20 +147,28 @@ Max scroll values are given for phone 560 / poster phone 520 and for laptop 1000
 - Pricing is **not yet public**: say only "Langganan kini dibuka" / "Subscriptions now open".
 - Never claim it passes Turnitin, writes the thesis for you, or replaces the supervisor.
 
-## Music (Tanner Helland, CC BY 4.0; credit is added to captions automatically)
+## Music (Pixabay, real instruments only; in `music/pixabay/`)
 
-| Track | Feel |
-|---|---|
-| Deeper | modern electronic, synth bass |
-| Syntheticity | synth/piano groove |
-| Familiar Roads | acoustic guitar, upbeat |
-| Daybreak | piano + jazz guitar, warm |
-| Leaving Millie (live piano) | emotional piano + strings |
-| Faith | airy guitar/harp/vibes, no drums |
-| Destiny | nylon guitar, gentle |
-| Crossroads | cinematic strings + piano + drums |
+The owner wants real, human-made music: no synth or electronic tracks, no sound effects. Every track below was
+checked on Pixabay on 5 Dec 2026: **not** tagged "AI generated" and **not** "Content ID Registered" (Content ID
+tracks can trigger copyright claims on Facebook and Instagram). Pixabay Content License: free for commercial use,
+no attribution required; captions still credit the artist (added automatically).
 
-Set `"music": {"track": "<name>", "variant": 0-5}`. The variant picks a different excerpt, so vary it.
+| Track | Artist | Feel |
+|---|---|---|
+| Warm Acoustic Guitar | Universfield | warm acoustic guitar, steady, friendly |
+| Acoustic Guitar | tape-echo | ambient acoustic guitar, calm |
+| Acoustic Guitar Version 3 | tape-echo | ambient acoustic guitar, soft |
+| Espresso Brown | Matthew_C_Wright | solo guitar, relaxed, cafe |
+| Inspiring Piano Cinematic Trailer | Kulakovka | inspiring piano, cinematic build |
+| Piano Music | PaulYudin | solo piano, gentle |
+| Sunny Ukulele | 331music | bright ukulele, playful |
+| Educational Corporate Documentary | alex-morgan | light corporate, learning, positive |
+| Emotional Violin Strings | DELOSound | emotional strings, viva / reflective |
+
+Set `"music": {"track": "<name>", "variant": 0-5}`. The variant picks a different excerpt, so vary it. To add a
+track: check its Pixabay page for both marks above, add it to `music/tracks.json` with its `cdn.pixabay.com`
+mp3 URL and push; the "Music library" GitHub Action downloads it.
 
 ## Idea bank (unused concepts; mark them as used in content-log.md)
 

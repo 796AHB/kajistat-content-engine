@@ -2,7 +2,7 @@
 import sys, subprocess, numpy as np, librosa, json
 
 import os
-MP3 = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'work', 'music', 'free-music', 'mp3') + '/'
+MP3 = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'music', 'pixabay') + '/'
 
 
 def analyse(name):
