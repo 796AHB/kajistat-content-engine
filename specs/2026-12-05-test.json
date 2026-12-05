@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-05",
+  "slug": "Bab5-Rangka",
+  "concept": "Every report ends with a Bab 5 discussion outline: first sentence from your data, highlighted placeholders for you to complete",
+  "music": {"track": "Daybreak", "variant": 3},
+  "bm": {
+    "video": [
+      ["type", 3.0, {"theme": "dark", "lines": [["Bab 5.", 240, "grad", 0.15, "SemiBold"], ["Sudah bermula.", 100, "fg", 0.9, "SemiBold"]]}],
+      ["device", 5.6, {"theme": "light", "lines": [["Rangka perbincangan.", 84, "fg", 0.1], ["Dari data anda.", 84, "grad", 0.6]],
+                       "device": "phone", "shot": "a_rep_t.jpg", "s0": 900, "s1": 1500, "st": 1.3, "sd": 3.6}],
+      ["type", 2.8, {"theme": "dark", "lines": [["Ruang kosong.", 110, "fg", 0.15], ["Untuk hujah anda.", 110, "sec", 0.75], ["Lengkapkan dengan literatur anda sendiri.", 46, "sec", 1.35, "Medium"]]}]
+    ],
+    "poster": {"template": "two_phones", "theme": "dark", "lines": [["Bab 5.", 150, "grad", "SemiBold"], ["Sudah bermula.", 72, "fg"]],
+               "shots": [["a_rep_t.jpg", 1350], ["b_alpha.jpg", 630]]},
+    "caption_video": "Bab 5. Sudah bermula.\nSetiap laporan KajiStat AI disertakan rangka perbincangan Bab 5. Ayat pertama ialah fakta daripada data anda, dan bahagian bertanda kuning menunggu literatur serta hujah anda sendiri.\nLangganan kini dibuka.",
+    "caption_poster": "Bab 5. Sudah bermula.\nRangka perbincangan daripada dapatan anda, dengan ruang untuk literatur dan hujah anda sendiri.\nkajistat.web.app",
+    "hashtags": "#KajiStatAI #tesis #Bab5 #Bab4"
+  },
+  "en": {
+    "video": [
+      ["type", 3.0, {"theme": "dark", "lines": [["Chapter 5.", 200, "grad", 0.15, "SemiBold"], ["Already started.", 100, "fg", 0.9, "SemiBold"]]}],
+      ["device", 5.6, {"theme": "light", "lines": [["A discussion outline.", 80, "fg", 0.1], ["From your data.", 84, "grad", 0.6]],
+                       "device": "phone", "shot": "a_rep_t_en.jpg", "s0": 900, "s1": 1450, "st": 1.3, "sd": 3.6}],
+      ["type", 2.8, {"theme": "dark", "lines": [["The gaps.", 110, "fg", 0.15], ["Are yours to fill.", 110, "sec", 0.75], ["Complete them with your own literature.", 46, "sec", 1.35, "Medium"]]}]
+    ],
+    "poster": {"template": "two_phones", "theme": "dark", "lines": [["Chapter 5.", 140, "grad", "SemiBold"], ["Already started.", 72, "fg"]],
+               "shots": [["a_rep_t_en.jpg", 1260], ["b_alpha_en.jpg", 600]]},
+    "caption_video": "Chapter 5. Already started.\nEvery KajiStat AI report comes with a Chapter 5 discussion outline. The first sentence is a fact from your data; the highlighted parts are left for your own literature and argument.\nSubscriptions now open.",
+    "caption_poster": "Chapter 5. Already started.\nA discussion outline built from your findings, with space for your own literature and argument.\nkajistat.web.app",
+    "hashtags": "#KajiStatAI #thesis #Chapter5 #Chapter4"
+  }
+}
