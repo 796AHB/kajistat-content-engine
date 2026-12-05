@@ -12,9 +12,10 @@ You are producing **one day** of premium social content for **KajiStat AI** (kaj
 Nothing is posted without the owner's "ok" in the chat. The owner chose this on 5 Dec 2026: the run prepares
 everything and asks once; after "ok" it schedules every post through Chrome.
 
-**The run happens the evening before** (about 9 pm), when the owner is home and his Mac is on, and prepares
-**tomorrow's** content: the spec date, file names and `plan.md` are tomorrow's date. The owner leaves for work at
-7:30 am, so nothing depends on the Mac in the morning: once scheduled, the platforms publish on their own.
+**Timing (owner's choice, 5 Dec 2026):** the run starts about 8:15 am and prepares **today's** content. The
+owner brings his Mac to work; he replies "ok" from the Claude app on his phone any time between 8 am and 8 pm.
+On "ok": every `plan.md` slot still in the future is scheduled at its time; every slot already past is
+**posted immediately**. The content itself (render + VO) never needs the Mac: VO is made on GitHub.
 
 ## Steps
 
@@ -34,7 +35,7 @@ Mac cannot be reached, still render without VO, send the pack, and say VO and sc
 7. Comments (read only): in Chrome, open TikTok Studio comments, Meta Business Suite inbox (FB + IG comments) and Threads activity. Collect comments since the last run. Write `work/out/<date>/replies.md`: platform, commenter, their comment, your draft reply.
 8. Send the pack: SendUserFile with both videos, both posters, `captions.md`, `threads.md`, `plan.md`, `replies.md`; then SendUserMessage with the concept, today's plan table, and the question: "Balas ok untuk jadualkan semua, atau beritahu apa nak diubah."
 9. Append a line to `content-log.md`, then commit and push (`git add specs content-log.md && git commit -m "content <date>" && git push`).
-10. After the owner replies "ok" (this needs the Mac, which is on in the evening) (or approves with changes): schedule every row of `plan.md` through Chrome. Facebook Page and Instagram: Meta Business Suite composer (the two are linked; choose the accounts per row), turn on "Set date and time". Threads: composer, More, Schedule. TikTok: TikTok Studio upload, Schedule, "Everyone". Decline every "Boost" offer. Then post the approved replies. Finish with a short table of what was scheduled where.
+10. After the owner replies "ok" (this needs his Mac reachable; if it is not, say so and wait for his next message) (or approves with changes): handle every row of `plan.md` through Chrome: a future slot is scheduled at its time, a past slot is published now. Facebook Page and Instagram: Meta Business Suite composer (the two are linked; choose the accounts per row), turn on "Set date and time". Threads: composer, More, Schedule. TikTok: TikTok Studio upload, Schedule, "Everyone". Decline every "Boost" offer. Then post the approved replies. Finish with a short table of what was scheduled where.
 
 ## Posting schedule (MYT; in `scripts/plan.py`)
 

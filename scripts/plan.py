@@ -59,6 +59,6 @@ def write(spec, out):
           'Video: **%s** · Photo: **%s** · Threads: **%s**. Captions: bilingual, the post\'s language first (captions.md).\n' % (v.upper(), p.upper(), t.upper()),
           '| Time (MYT) | Platform | File |', '| --- | --- | --- |']
     md += ['| %s | %s | %s |' % r for r in rows]
-    md += ['', 'Comments: reply in the evening session after approval; never promise prices, refunds or features not in GUIDE.md.']
+    md += ['', 'Comments: reply after approval after approval; never promise prices, refunds or features not in GUIDE.md.']
     open(os.path.join(out, 'plan.md'), 'w').write('\n'.join(md) + '\n')
     return rows
