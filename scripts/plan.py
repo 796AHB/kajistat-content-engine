@@ -4,20 +4,23 @@ Language rotation (one page, bilingual): even calendar day -> video BM + photo E
 odd day -> video EN + photo BM + Threads BM. Override with spec["rotation"] = "bm-video" | "en-video".
 
 Times are Asia/Kuala_Lumpur, chosen from 2026 timing studies (see GUIDE.md "Posting schedule"):
-  Threads: weekday mornings, weekends late morning (Threads engagement drops in the evening).
-  Photo:   lunch break on weekdays, late morning on weekends.
+  Photo:   12:00 weekdays (start of lunch), 11:00 weekends.
+  Threads: chain at 12:45 (lunch) and the day's video at 21:15 (night). Owner's call on 5 Dec 2026:
+           his Malaysian student audience is on Threads at lunch and at night. Check against Threads
+           insights after 30 days (global studies put Threads peaks on weekday mornings).
   Video:   20:30 every day (Malaysian TikTok/Reels prime time is 19:00-22:00).
 """
 import os, datetime
 
 SLOTS = {
-    'weekday': {'threads': '09:00', 'photo': '12:30', 'video': '20:30'},
-    'weekend': {'threads': '10:00', 'photo': '11:00', 'video': '20:30'},
+    'weekday': {'photo': '12:00', 'threads': '12:45', 'video': '20:30', 'threads_video': '21:15'},
+    'weekend': {'photo': '11:00', 'threads': '12:45', 'video': '20:30', 'threads_video': '21:15'},
 }
 PLATFORMS = {
-    'threads': ['Threads'],
+    'threads': ['Threads (chain)'],
     'photo': ['Facebook Page', 'Instagram (feed)', 'TikTok (photo)'],
     'video': ['TikTok', 'Instagram (Reels)', 'Facebook Page (Reels)'],
+    'threads_video': ['Threads (video + short hook)'],
 }
 
 
@@ -46,8 +49,9 @@ def write(spec, out):
         'photo': 'KajiStat-%s-%s-%s.png' % (p.upper(), date, slug),
         'threads': 'threads.md (%s)' % t.upper(),
     }
+    files['threads_video'] = files['video']
     rows = []
-    for key in ('threads', 'photo', 'video'):
+    for key in ('photo', 'threads', 'video', 'threads_video'):
         for plat in PLATFORMS[key]:
             rows.append((s[key], plat, files[key]))
     rows.sort()
@@ -55,6 +59,6 @@ def write(spec, out):
           'Video: **%s** · Photo: **%s** · Threads: **%s**. Captions: bilingual, the post\'s language first (captions.md).\n' % (v.upper(), p.upper(), t.upper()),
           '| Time (MYT) | Platform | File |', '| --- | --- | --- |']
     md += ['| %s | %s | %s |' % r for r in rows]
-    md += ['', 'Comments: reply in the morning session after approval; never promise prices, refunds or features not in GUIDE.md.']
+    md += ['', 'Comments: reply in the evening session after approval; never promise prices, refunds or features not in GUIDE.md.']
     open(os.path.join(out, 'plan.md'), 'w').write('\n'.join(md) + '\n')
     return rows

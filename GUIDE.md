@@ -12,6 +12,10 @@ You are producing **one day** of premium social content for **KajiStat AI** (kaj
 Nothing is posted without the owner's "ok" in the chat. The owner chose this on 5 Dec 2026: the run prepares
 everything and asks once; after "ok" it schedules every post through Chrome.
 
+**The run happens the evening before** (about 9 pm), when the owner is home and his Mac is on, and prepares
+**tomorrow's** content: the spec date, file names and `plan.md` are tomorrow's date. The owner leaves for work at
+7:30 am, so nothing depends on the Mac in the morning: once scheduled, the platforms publish on their own.
+
 ## Steps
 
 This run needs the owner's Mac (Chrome with the Claude extension, and the Desktop Commander tools). If the
@@ -22,27 +26,28 @@ Mac cannot be reached, still render without VO, send the pack, and say VO and sc
 3. Write `specs/<YYYY-MM-DD>.json` (format: `specs/example-2026-12-05.json`, plus the `vo` and `threads` keys below). The date is today's date in Asia/Kuala_Lumpur.
    - `"vo": {"<lang>": ["<scene 1 line>", "<scene 2 line>", ..., "<end card line>"]}`: one spoken line per scene, including the end card, **only for the language of today's video** in `plan.md` (the other video keeps music only). Each line says what that scene shows on screen, in a conversational voice (5–15 words). The end-card line closes with "link di bio" / "link in bio". No apostrophes (the voice site rejects them). Verified claims only. Optional `"vo_voice": {"name": "Kore", "emotion": "santai", "speed": 1.0}`.
    - `"threads": {"lang": "bm"|"en", "posts": [...]}`: 5–7 posts, each under 450 characters. Post 1 is the hook. Value first (a real statistics tip); the product appears only in the last post. No links (say "link di bio").
-4. VO (on the Mac): make sure `/Users/mac/kajistat-ai-v2/kajistat-vo/vo.py` matches `tools/vo.py` (rewrite it with Desktop Commander `write_file`, mode "rewrite", if not). Write the spec's `vo` and `vo_voice` keys to `/Users/mac/kajistat-ai-v2/kajistat-vo/<date>.json`, then run with Desktop Commander `start_process`:
-   `cd /Users/mac/kajistat-ai-v2/kajistat-vo && python3 -u vo.py --spec <date>.json <date>`
-   It writes one clip per scene (`bm_01.wav`, `bm_02.wav`, ...), pausing between requests and retrying errors. The site runs on a Gemini quota: if it answers 429 "exceeded your current quota", stop, render without VO and tell the owner. Bring the clips in with `device_stage_files` and copy them to `work/vo/<date>/`. A run without the Mac skips this step.
+4. VO (on GitHub, no computer needed): commit and push the spec first (`git add specs/<date>.json && git commit -m "spec <date>" && git -c push.negotiate=true push`). The "Voice-over" GitHub Action (`.github/workflows/vo.yml`) generates one clip per scene with `tools/vo.py` and commits them to `vo/<date>/` (about 1–2 minutes per clip, because the voice site needs pauses). Poll every 60 s with `git pull --rebase` until `vo/<date>/` holds one clip per line, for at most 20 minutes (`gh run list -R 796AHB/kajistat-content-engine -L 3` shows progress if `gh` works). Then use `--vo vo/<date>` in step 6.
+   - If the Action fails or times out, and the Mac is reachable: run the same thing there with Desktop Commander (`/Users/mac/kajistat-ai-v2/kajistat-vo/vo.py --spec <date>.json <date>`, copy `tools/vo.py` there first if it differs), stage the clips with `device_stage_files`.
+   - If the site answers 429 "exceeded your current quota", the owner's Gemini credit has run out: render without VO and tell him to top up in Google AI Studio.
 5. `python3 scripts/daily.py specs/<date>.json --preview`. **Look at** `check-video-bm.jpg`, `check-video-en.jpg` and both posters with the Read tool. Fix anything that overflows, collides or looks unbalanced, and preview again.
-6. `python3 -I scripts/daily.py specs/<date>.json --vo work/vo/<date>` for the full render (about 45 s). Each scene is lengthened, when needed, to hold its VO line, and each line starts as its scene starts, so voice and screen always match.
+6. `python3 -I scripts/daily.py specs/<date>.json --vo vo/<date>` for the full render (about 45 s). Each scene is lengthened, when needed, to hold its VO line, and each line starts as its scene starts, so voice and screen always match.
 7. Comments (read only): in Chrome, open TikTok Studio comments, Meta Business Suite inbox (FB + IG comments) and Threads activity. Collect comments since the last run. Write `work/out/<date>/replies.md`: platform, commenter, their comment, your draft reply.
 8. Send the pack: SendUserFile with both videos, both posters, `captions.md`, `threads.md`, `plan.md`, `replies.md`; then SendUserMessage with the concept, today's plan table, and the question: "Balas ok untuk jadualkan semua, atau beritahu apa nak diubah."
 9. Append a line to `content-log.md`, then commit and push (`git add specs content-log.md && git commit -m "content <date>" && git push`).
-10. After the owner replies "ok" (or approves with changes): schedule every row of `plan.md` through Chrome. Facebook Page and Instagram: Meta Business Suite composer (the two are linked; choose the accounts per row), turn on "Set date and time". Threads: composer, More, Schedule. TikTok: TikTok Studio upload, Schedule, "Everyone". Decline every "Boost" offer. Then post the approved replies. Finish with a short table of what was scheduled where.
+10. After the owner replies "ok" (this needs the Mac, which is on in the evening) (or approves with changes): schedule every row of `plan.md` through Chrome. Facebook Page and Instagram: Meta Business Suite composer (the two are linked; choose the accounts per row), turn on "Set date and time". Threads: composer, More, Schedule. TikTok: TikTok Studio upload, Schedule, "Everyone". Decline every "Boost" offer. Then post the approved replies. Finish with a short table of what was scheduled where.
 
 ## Posting schedule (MYT; in `scripts/plan.py`)
 
 | Slot | Weekday | Weekend | Platforms |
 |---|---|---|---|
-| Threads chain | 09:00 | 10:00 | Threads |
-| Photo | 12:30 | 11:00 | Facebook Page, Instagram feed, TikTok photo |
+| Photo | 12:00 | 11:00 | Facebook Page, Instagram feed, TikTok photo |
+| Threads chain | 12:45 | 12:45 | Threads |
 | Video (with VO) | 20:30 | 20:30 | TikTok, Instagram Reels, Facebook Reels |
+| Threads video | 21:15 | 21:15 | Threads: the day's video with a one-line hook |
 
 Language rotation: even calendar day = video BM, photo EN, Threads EN; odd day = the reverse. Captions are bilingual, the post's language first.
 
-Why these times (2026 studies): Threads engagement is highest on weekday mornings and lowest in the evening and at weekends (Buffer, 2.5M posts); Malaysian TikTok peaks 7–10 pm (TokPortal; Silvermouse); Instagram, Facebook and TikTok do best 7–10 pm at weekends (Iconosquare, 4M posts); Facebook does best on weekday mornings to midday (Buffer). Revisit after 30 days with each platform's own analytics (TikTok Studio, Meta Business Suite insights) and move the slots to this account's real peaks.
+Why these times: Threads at lunch and at night is the owner's call for his Malaysian student audience (global 2026 studies put Threads peaks on weekday mornings, so compare with Threads insights after 30 days); Malaysian TikTok peaks 7–10 pm (TokPortal; Silvermouse); Instagram, Facebook and TikTok do best 7–10 pm at weekends (Iconosquare, 4M posts); Facebook does best on weekday mornings to midday (Buffer). Revisit after 30 days with each platform's own analytics (TikTok Studio, Meta Business Suite insights) and move the slots to this account's real peaks.
 
 ## Voice-over (SuaraMelayu AI)
 
