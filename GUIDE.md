@@ -89,6 +89,15 @@ Why these times: Threads at lunch and at night is the owner's call for his Malay
 - Hostile or spam comments: no reply; list them for the owner.
 - Replies are drafts until the owner says ok. Never DM anyone.
 
+## Targeted follows (daily, approved by the owner on 6 Dec; no ok needed)
+
+- 10 to 15 new follows a day across Instagram, Threads and TikTok. Never more than 20. Never bulk-unfollow.
+- Targets only: university postgraduate institutes and centres (IPS, SGS, PPS, Pusat Pengajian Siswazah), postgraduate student associations and clubs, and Malaysian or BM thesis-tips accounts.
+- Skip: SPSS or thesis "service" sellers (competitors), personal accounts, non-Malaysian or non-BM/EN accounts, AI-generated profiles.
+- Check `follows.md` first and never follow the same account twice on a platform. Add each new follow there with the date.
+- Instagram: search box on /explore/, open the profile, click the header "Follow" button. Threads: threads.com/@handle; click the profile's Follow button, not a suggestion in the sidebar. TikTok: search the same names; if a CAPTCHA appears, stop and tell the owner.
+- Report the count and handles in the daily pack.
+
 ## Brand and design rules (Apple-style, premium)
 
 - Logo: the "Trend K" icon and lockup in `assets/brand/` (also the `kajistat-brand` skill if it is available). The end card and posters place it automatically: `lockup()` at the top of hero posters, at the foot of text/qa posters, and a large icon on the cta poster and video end card. Never redraw, recolour or stretch it.
