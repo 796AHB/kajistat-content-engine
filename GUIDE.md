@@ -91,7 +91,7 @@ Why these times: Threads at lunch and at night is the owner's call for his Malay
 
 ## Proactive Threads replies (daily, owner-approved; post directly, no ok needed)
 
-- 4 to 6 replies a day, only on posts from the last 7 days by Malaysian students (BM or EN). Never reply to the same post twice; check content-log.md.
+- 4 to 6 replies a day, on posts from the last 3 months (newest first) by Malaysian students (BM or EN). Also value-add replies on popular SPSS or Chapter 4 tip posts. Keep each reply under 450 characters (Threads limit is 500). Never reply to the same post twice; check content-log.md.
 - Someone directly asks for an SPSS service or helper: offer KajiStat AI straight away (what it does + "Langganan baru dibuka, link di bio").
 - Someone asks a question about SPSS, Chapter 4 or statistics, or is collecting survey responses: give a real tip first, then mention KajiStat AI gently.
 - Use "saya/awak", never "aku/kau". Casual but respectful. Mirror the poster's language.

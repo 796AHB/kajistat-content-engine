@@ -36,3 +36,12 @@ Best Threads search: "spss" on the Top tab (the Recent tab is mostly Indonesian)
 - @h.ruqayyahh/post/DgkWuMvEZmc (18h, EN) – MGT651 survey
 - @sofeazaidi.i/post/DghWrwPmHTM (2d) – UniSZA thesis survey
 Other good searches: "spss help", "need help spss", "fyp spss", "statistics assignment help", "soal selidik".
+- (3-month window, owner-approved) @putririri1/post/Dfy9M-REaQi (16 Nov) direct offer
+- @dhnlght/post/Df1gwqiie3Q (17 Nov, EN) direct offer
+- @hopp3anut/post/DfEwelmE9TL (29 Oct) direct offer
+- @noor_izzati16/post/DfpbKsyE8LC (12 Nov) FYP Ch4 tip
+- @theemtcha/post/Dgklx1PE51F (16h, EN) negative Cronbach alpha tip
+- @misyu9512/post/DdWpQOkj4JK (16 Sep, 16K views) value-add on SPSS notes
+- @ruzlaini/post/DeRIw4VCX87 (9 Oct, EN) value-add on Ch4 tip
+Threads replies have a 500-character limit; keep each reply under 450.
+Skip (competitors): marliaomar_, nur_alfaaaa, assignmentfyp.educhirp, braderspss, fxiqxxh, dianahanafi, nurulfatihahr, muhzadit.
