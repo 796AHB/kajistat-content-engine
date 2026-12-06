@@ -45,3 +45,14 @@ Other good searches: "spss help", "need help spss", "fyp spss", "statistics assi
 - @ruzlaini/post/DeRIw4VCX87 (9 Oct, EN) value-add on Ch4 tip
 Threads replies have a 500-character limit; keep each reply under 450.
 Skip (competitors): marliaomar_, nur_alfaaaa, assignmentfyp.educhirp, braderspss, fxiqxxh, dianahanafi, nurulfatihahr, muhzadit.
+- @starrym3x/post/Dgbn3CuExkz (2 Dec) laptop jammed by SPSS → browser, no install
+- @mev0yez/post/DdHAmEJH_4H (10 Sep) wants SPSS classes → learning tip
+- @nuruljannah_rumainor/post/DgCRHpnknkK (22 Nov) what SPSS stands for
+- @laksa.holic/post/DgjqeTHGl6g (5 Dec, EN, UNIMAS) started analysis
+- @nasuehaa04/post/DgUZBVAmaGv (29 Nov, EN) FYP survey (TPB)
+- @hnisashikin/post/DgUjICPoAEI (29 Nov, EN) Gen Z Rapid KL survey
+- @che.alysya/post/Df9No1KFMpk (20 Nov, UTM) wants to learn SPSS
+Replied in an earlier session (5 Dec, before logging existed): che.alysya Df9No1KFMpk, wreck_10 Dgh5UMkkm1I, mev0yez Dge93w9EsOF. These two now have 2 replies each from us.
+Before replying, open the post and check for an existing a[href^="/@kajistatai/post/"]; skip if found.
+Searched to exhaustion 6 Dec: spss, spss service/help/trial, need help spss, fyp spss, chapter 4 spss, analisis data (spss), data analysis help, statistics assignment help, statistik, cronbach alpha, normality test, regression spss, anova, t-test, likert scale, kuantitatif tesis, soal selidik, respondents fyp, master thesis analysis, postgraduate malaysia.
+Skipped: Indonesian posts (nurmadyaaay, _itskaii11, erzan12_, etc.), nur.hdayh (not about SPSS).
