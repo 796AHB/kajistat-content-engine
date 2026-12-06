@@ -23,3 +23,11 @@
 | 2026-12-05 | Post-hoc: Tiga kumpulan. Yang mana berbeza? / Three groups. Which ones differ? (ANOVA + Levene/Welch + Bonferroni; poster hero_laptop) | Deeper v2 | light | laptop (d_anova) |
 | 2026-12-05 (test run) | Bab 5 outline: Bab 5. Sudah bermula. / Chapter 5. Already started. (poster two_phones) | Daybreak v3 | dark | phone (a_rep_t) |
 | 2026-12-06 | Launch day 2 (Sun): Teaser 2 "Tanpa SPSS." photo + Threads Chain 1 (BM, 5 kesilapan SPSS) + library V02 (BM) "Tak perlu." | Warm Acoustic Guitar (library) | light | library V02 (laptop d_rep) |
+
+## 2026-12-06 Threads replies (as @kajistatai, owner-requested)
+- @eeel_llyyy/post/Dgl5YFjE6nq (4h) – full report vs analysis only
+- @elyvnae_/post/Dgkoz0Nkm42 (15h) – cheap SPSS help
+- @mev0yez/post/DgkS7x5Ev5- (19h) – assignment, wants to understand steps
+- @wreck_10/post/Dgh5UMkkm1I (1d) – Pearson + regression
+- @irishaurellia/post/DgblJZFk6AW (4d) – Ch4 analysis
+Best Threads search: "spss" on the Top tab (the Recent tab is mostly Indonesian). Never reply to the same post twice.
