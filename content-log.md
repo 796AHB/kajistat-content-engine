@@ -22,3 +22,4 @@
 | 2026-12-05 (sample) | Reliability: α = .88. Baik. / Good. | Faith v0 | dark | phone (b_alpha) |
 | 2026-12-05 | Post-hoc: Tiga kumpulan. Yang mana berbeza? / Three groups. Which ones differ? (ANOVA + Levene/Welch + Bonferroni; poster hero_laptop) | Deeper v2 | light | laptop (d_anova) |
 | 2026-12-05 (test run) | Bab 5 outline: Bab 5. Sudah bermula. / Chapter 5. Already started. (poster two_phones) | Daybreak v3 | dark | phone (a_rep_t) |
+| 2026-12-06 | Launch day 2 (Sun): Teaser 2 "Tanpa SPSS." photo + Threads Chain 1 (BM, 5 kesilapan SPSS) + library V02 (BM) "Tak perlu." | Warm Acoustic Guitar (library) | light | library V02 (laptop d_rep) |

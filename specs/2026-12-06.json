@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-06",
+ "slug": "Launch-Teaser2-V02",
+ "rotation": "bm-video",
+ "concept": "Launch week day 2 (Sunday): Teaser 2 'Tanpa SPSS. / No SPSS.' photo; Threads Chain 1 (BM) '5 kesilapan SPSS' from the owner's doc; library video V02 'Tak perlu.' (BM, VO already in the file)",
+ "launch_day": {
+  "photo": "launch/KajiStat-Teaser-2-Tanpa-SPSS.png",
+  "video": "library/KajiStat-BM-V02-Tak-Perlu.mp4",
+  "library": "V02"
+ },
+ "threads": {
+  "lang": "bm",
+  "posts": [
+   "Penyelia pulangkan Bab 4 dengan satu soalan: \"Kenapa guna ujian ni?\" 😶\n\n5 kesilapan SPSS yang paling kerap buat Bab 4 kena buat semula (dan cara elak setiap satu) 🧵",
+   "❌ Terus run ujian tanpa semak taburan data.\n✅ Semak normaliti dulu. Shapiro-Wilk untuk sampel kecil; untuk sampel besar, tengok juga skewness, kurtosis dan histogram. Keputusan ni yang tentukan kau guna ujian parametrik atau bukan parametrik.",
+   "❌ Tulis p = .000 sebab itu yang SPSS keluarkan.\n✅ Nilai p tak pernah betul-betul sifar. Ikut APA 7, tulis p < .001.",
+   "❌ Lapor \"signifikan\" sahaja.\n✅ Signifikan tak sama dengan besar. Sertakan saiz kesan: Cohen's d untuk ujian-t, eta kuasa dua (η²) untuk ANOVA, r untuk korelasi. Pemeriksa memang cari ni.",
+   "❌ Buat ujian-t berkali-kali untuk banding 3 kumpulan atau lebih.\n✅ Guna ANOVA sehala, kemudian ujian post hoc. Banyak ujian-t berasingan naikkan risiko ralat Jenis I (jumpa perbezaan yang sebenarnya tiada).",
+   "❌ Salin jadual output SPSS terus ke Word.\n✅ Format semula ikut APA 7: tajuk jadual dalam italik, tiada garis menegak, perpuluhan konsisten, dan nota di bawah jadual bila perlu.",
+   "Simpan thread ni untuk Bab 4 kau 📌\n\nDan kalau kau rasa semua ni patut boleh dibuat automatik... kami setuju. Tunggu Selasa ni 👀\n\n#tesis #spss #bab4"
+  ]
+ },
+ "threads_video_hook": "Tak reti SPSS? Tak perlu. 🎧"
+}
