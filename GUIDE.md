@@ -94,7 +94,8 @@ Why these times: Threads at lunch and at night is the owner's call for his Malay
 - 4 to 6 replies a day, on posts from the last 3 months (newest first) by Malaysian students (BM or EN). Also value-add replies on popular SPSS or Chapter 4 tip posts. Keep each reply under 450 characters (Threads limit is 500). Never reply to the same post twice: check content-log.md AND open the post to look for an existing @kajistatai reply first.
 - Where to look first (owner tip): Threads topics, URL threads.com/search?q=<topic>&serp_type=tags. Topics: SPSS, SPSS Help, SPSS Analysis, SPSS Helper, Thesis Help, Statistic Assignment, FYP Student. Then keyword search (Top tab): spss, spss help, need help spss, fyp spss, cronbach alpha, soal selidik. Scroll each feed to the bottom.
 - Someone directly asks for an SPSS service or helper: offer KajiStat AI straight away (what it does + "Langganan baru dibuka, link di bio").
-- Someone asks a question about SPSS, Chapter 4 or statistics, or is collecting survey responses: give a real tip first, then mention KajiStat AI gently.
+- Someone asks a question about SPSS, Chapter 4 or statistics: give a real tip first, then mention KajiStat AI gently.
+- Do NOT reply on "please fill my survey / need respondents" posts: owners delete those replies (3 of 3 removed on 6 Dec). Exception: the owner says they have started their analysis.
 - Use "saya/awak", never "aku/kau". Casual but respectful. Mirror the poster's language.
 - Same claim limits as Comments: no prices, no Turnitin, never "we do it for you".
 

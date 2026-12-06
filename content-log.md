@@ -61,3 +61,5 @@ Skipped: Indonesian posts (nurmadyaaay, _itskaii11, erzan12_, etc.), nur.hdayh (
 - @raizenechan/post/DfZciMLkxap (6 Nov, EN) direct offer
 - @the_veterans_choice/post/DfzzujoF_AR (17 Nov, EN) direct offer
 Topics checked 6 Dec (all exhausted): SPSS, SPSS Help, SPSS Analysis, SPSS Helper, Thesis Help, Statistic Assignment, Assignment Helper, FYP Degree, FYP Student, Projek Ilmiah, Postgraduate Journey.
+Audit 6 Dec 16:55: replies REMOVED (most likely by the post owner): jiajundesmondang, sofeazaidi.i, nasuehaa04 (all "please fill my survey" posts) and the 2nd duplicate on wreck_10. The other 23 are still up.
+Lesson: never pitch on respondent-recruitment posts; never post a 2nd reply on the same thread.
