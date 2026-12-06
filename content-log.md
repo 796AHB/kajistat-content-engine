@@ -56,3 +56,8 @@ Replied in an earlier session (5 Dec, before logging existed): che.alysya Df9No1
 Before replying, open the post and check for an existing a[href^="/@kajistatai/post/"]; skip if found.
 Searched to exhaustion 6 Dec: spss, spss service/help/trial, need help spss, fyp spss, chapter 4 spss, analisis data (spss), data analysis help, statistics assignment help, statistik, cronbach alpha, normality test, regression spss, anova, t-test, likert scale, kuantitatif tesis, soal selidik, respondents fyp, master thesis analysis, postgraduate malaysia.
 Skipped: Indonesian posts (nurmadyaaay, _itskaii11, erzan12_, etc.), nur.hdayh (not about SPSS).
+- (via Threads topics) @edamamsee/post/DemSo35ExqD (17 Oct, EN) direct offer
+- @avocadochip__/post/Dgg_GLtmkJo (4 Dec) direct offer
+- @raizenechan/post/DfZciMLkxap (6 Nov, EN) direct offer
+- @the_veterans_choice/post/DfzzujoF_AR (17 Nov, EN) direct offer
+Topics checked 6 Dec (all exhausted): SPSS, SPSS Help, SPSS Analysis, SPSS Helper, Thesis Help, Statistic Assignment, Assignment Helper, FYP Degree, FYP Student, Projek Ilmiah, Postgraduate Journey.
