@@ -31,3 +31,8 @@
 - @wreck_10/post/Dgh5UMkkm1I (1d) – Pearson + regression
 - @irishaurellia/post/DgblJZFk6AW (4d) – Ch4 analysis
 Best Threads search: "spss" on the Top tab (the Recent tab is mostly Indonesian). Never reply to the same post twice.
+- @ssyonxee/post/DgZscoBEjSt (4d) – direct service request → direct offer
+- @jiajundesmondang/post/DghyLdIE9lW (1d, EN) – stats assignment survey
+- @h.ruqayyahh/post/DgkWuMvEZmc (18h, EN) – MGT651 survey
+- @sofeazaidi.i/post/DghWrwPmHTM (2d) – UniSZA thesis survey
+Other good searches: "spss help", "need help spss", "fyp spss", "statistics assignment help", "soal selidik".

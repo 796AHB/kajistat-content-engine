@@ -89,6 +89,14 @@ Why these times: Threads at lunch and at night is the owner's call for his Malay
 - Hostile or spam comments: no reply; list them for the owner.
 - Replies are drafts until the owner says ok. Never DM anyone.
 
+## Proactive Threads replies (daily, owner-approved; post directly, no ok needed)
+
+- 4 to 6 replies a day, only on posts from the last 7 days by Malaysian students (BM or EN). Never reply to the same post twice; check content-log.md.
+- Someone directly asks for an SPSS service or helper: offer KajiStat AI straight away (what it does + "Langganan baru dibuka, link di bio").
+- Someone asks a question about SPSS, Chapter 4 or statistics, or is collecting survey responses: give a real tip first, then mention KajiStat AI gently.
+- Use "saya/awak", never "aku/kau". Casual but respectful. Mirror the poster's language.
+- Same claim limits as Comments: no prices, no Turnitin, never "we do it for you".
+
 ## Targeted follows (daily, approved by the owner on 6 Dec; no ok needed)
 
 - 10 to 15 new follows a day on each of Instagram, Facebook Page, Threads and TikTok. Never more than 20. Never bulk-unfollow.
