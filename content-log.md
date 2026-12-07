@@ -72,3 +72,4 @@ Lesson: never pitch on respondent-recruitment posts; never post a 2nd reply on t
 - TikTok: all earlier posts show 0 views (5-6 Dec).
 - Chrome disconnected ~09:50 MYT before follows and Threads replies.
 - 7 Dec ~10:05 MYT: replied to @sofeazaidi.i/post/DgmfLd3GN_w ("Sama-sama! Semoga lancar kutip data 🤍"). Then Threads search for "spss" redirected every Threads page to auth_platform/no_challenge ("Something went wrong"): account checkpoint. Stopped all Threads activity; owner must open Threads and clear it.
+- 7 Dec ~10:10 MYT: Instagram also redirected to auth_platform/lrr_limbo "Try another device to continue" (account recovery, logged out in Chrome). Meta checkpoint on IG + Threads. No follows done on any platform; all activity stopped until the owner recovers the account on his phone.
