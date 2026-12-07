@@ -23,6 +23,7 @@
 | 2026-12-05 | Post-hoc: Tiga kumpulan. Yang mana berbeza? / Three groups. Which ones differ? (ANOVA + Levene/Welch + Bonferroni; poster hero_laptop) | Deeper v2 | light | laptop (d_anova) |
 | 2026-12-05 (test run) | Bab 5 outline: Bab 5. Sudah bermula. / Chapter 5. Already started. (poster two_phones) | Daybreak v3 | dark | phone (a_rep_t) |
 | 2026-12-06 | Launch day 2 (Sun): Teaser 2 "Tanpa SPSS." photo + Threads Chain 1 (BM, 5 kesilapan SPSS) + library V02 (BM) "Tak perlu." | Warm Acoustic Guitar (library) | light | library V02 (laptop d_rep) |
+| 2026-12-07 | Launch day 3 (Mon): Teaser 3 "Segera" photo + Threads Chain 2 (EN, Which test should I use?) + new video: Regression "Apa yang meramal apa. / What predicts what." (EN VO, 4 clips; posters hero_phone dark, held in reserve) | Piano Music v1 | light | phone (b_reg) |
 
 ## 2026-12-06 Threads replies (as @kajistatai, owner-requested)
 - @eeel_llyyy/post/Dgl5YFjE6nq (4h) – full report vs analysis only
