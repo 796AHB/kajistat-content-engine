@@ -71,3 +71,4 @@ Lesson: never pitch on respondent-recruitment posts; never post a 2nd reply on t
 - Threads Account Status 7 Dec: 5 of our replies removed by Threads as SPAM on 6 Dec (not by post owners). Keep proactive replies few, value-first, no product pitch, until this settles.
 - TikTok: all earlier posts show 0 views (5-6 Dec).
 - Chrome disconnected ~09:50 MYT before follows and Threads replies.
+- 7 Dec ~10:05 MYT: replied to @sofeazaidi.i/post/DgmfLd3GN_w ("Sama-sama! Semoga lancar kutip data 🤍"). Then Threads search for "spss" redirected every Threads page to auth_platform/no_challenge ("Something went wrong"): account checkpoint. Stopped all Threads activity; owner must open Threads and clear it.
