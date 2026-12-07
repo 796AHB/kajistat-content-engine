@@ -64,3 +64,10 @@ Skipped: Indonesian posts (nurmadyaaay, _itskaii11, erzan12_, etc.), nur.hdayh (
 Topics checked 6 Dec (all exhausted): SPSS, SPSS Help, SPSS Analysis, SPSS Helper, Thesis Help, Statistic Assignment, Assignment Helper, FYP Degree, FYP Student, Projek Ilmiah, Postgraduate Journey.
 Audit 6 Dec 16:55: replies REMOVED (most likely by the post owner): jiajundesmondang, sofeazaidi.i, nasuehaa04 (all "please fill my survey" posts) and the 2nd duplicate on wreck_10. The other 23 are still up.
 Lesson: never pitch on respondent-recruitment posts; never post a 2nd reply on the same thread.
+
+## 2026-12-07 scheduling (after owner ok, Browser 1 = kajistatai@gmail.com)
+- FB+IG Teaser 3 12:00; FB+IG Reel 20:30; Threads chain 2 (7 posts) 12:45; Threads video 21:15; TikTok photo (Soft Piano, Night Silence) 12:00; TikTok video 20:30 (AI-generated label on).
+- Threads web: the AI label disables Schedule, so the Threads video hook says '(AI voice)' instead.
+- Threads Account Status 7 Dec: 5 of our replies removed by Threads as SPAM on 6 Dec (not by post owners). Keep proactive replies few, value-first, no product pitch, until this settles.
+- TikTok: all earlier posts show 0 views (5-6 Dec).
+- Chrome disconnected ~09:50 MYT before follows and Threads replies.
