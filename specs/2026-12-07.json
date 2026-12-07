@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-07",
+ "slug": "Regresi-Meramal",
+ "concept": "Regression: Apa yang meramal apa. / What predicts what. (multiple regression: R², β, t, p, VIF, 16.4% of variance explained, findings text). Launch week day 3 (Mon): photo slot = Teaser 3 'Segera'; Threads = Chain 2 (EN) 'Which test should I use?' from the owner's doc",
+ "rotation": "en-video",
+ "launch_day": {"photo": "launch/KajiStat-Teaser-3-Segera.png"},
+ "music": {"track": "Piano Music", "variant": 1},
+ "bm": {
+  "video": [
+   ["type", 3.0, {"theme": "light", "lines": [["Apa yang meramal", 112, "fg", 0.15, "SemiBold"], ["apa.", 200, "grad", 0.8, "SemiBold"]]}],
+   ["device", 5.6, {"theme": "dark", "lines": [["Regresi berganda.", 88, "fg", 0.1], ["R², β, t, p, VIF.", 84, "grad", 0.6]], "device": "phone", "shot": "b_reg.jpg", "s0": 0, "s1": 760, "st": 1.4, "sd": 3.6}],
+   ["type", 2.6, {"theme": "light", "lines": [["16.4% varians.", 100, "fg", 0.15], ["Dihuraikan untuk anda.", 50, "sec", 0.7, "Medium"]]}]
+  ],
+  "poster": {"template": "hero_phone", "theme": "dark", "lines": [["R² = .16", 150, "grad"], ["Apa yang meramal apa.", 64, "fg"]], "sub": "Regresi linear berganda dengan R², β, t, p dan VIF, berserta dapatan Bab 4 yang siap ditulis.", "link": "Ketahui lebih lanjut", "shot": "b_reg.jpg", "scroll": 0},
+  "caption_video": "Apa yang meramal apa.\nRegresi linear berganda dengan R², β, t, p dan VIF dalam jadual APA 7, berserta dapatan Bab 4 yang siap ditulis.\nLangganan kini dibuka. Link di bio.",
+  "caption_poster": "Apa yang meramal apa.\nRegresi linear berganda dengan R², β, t, p dan VIF, berserta dapatan Bab 4 yang siap ditulis.\nkajistat.web.app",
+  "hashtags": "#KajiStatAI #tesis #bab4 #regresi #spss"
+ },
+ "en": {
+  "video": [
+   ["type", 3.0, {"theme": "light", "lines": [["What predicts", 124, "fg", 0.15, "SemiBold"], ["what.", 200, "grad", 0.8, "SemiBold"]]}],
+   ["device", 5.6, {"theme": "dark", "lines": [["Multiple regression.", 80, "fg", 0.1], ["R², β, t, p, VIF.", 84, "grad", 0.6]], "device": "phone", "shot": "b_reg_en.jpg", "s0": 0, "s1": 760, "st": 1.4, "sd": 3.6}],
+   ["type", 2.6, {"theme": "light", "lines": [["16.4% of variance.", 96, "fg", 0.15], ["Explained in plain words.", 48, "sec", 0.7, "Medium"]]}]
+  ],
+  "poster": {"template": "hero_phone", "theme": "dark", "lines": [["R² = .16", 150, "grad"], ["What predicts what.", 68, "fg"]], "sub": "Multiple linear regression with R², β, t, p and VIF, plus Chapter 4 findings already written.", "link": "Learn more", "shot": "b_reg_en.jpg", "scroll": 0},
+  "caption_video": "What predicts what.\nMultiple linear regression with R², β, t, p and VIF in APA 7 tables, plus the Chapter 4 findings already written.\nSubscriptions now open. Link in bio.",
+  "caption_poster": "What predicts what.\nMultiple linear regression with R², β, t, p and VIF, plus Chapter 4 findings already written.\nkajistat.web.app",
+  "hashtags": "#KajiStatAI #thesis #chapter4 #regression #spss"
+ },
+ "vo": {
+  "en": [
+   "What predicts what? That is the question regression answers.",
+   "KajiStat AI runs multiple regression, with R squared, beta, p and VIF.",
+   "Then it explains the model in plain words, ready for Chapter 4.",
+   "KajiStat AI. Subscriptions now open. Link in bio."
+  ]
+ },
+ "vo_voice": {"name": "Kore", "emotion": "santai", "speed": 1.0},
+ "threads_video_hook": "What predicts what. 🎧",
+ "threads": {
+  "lang": "en",
+  "posts": [
+   "\"Which statistical test should I use?\"\n\nThe question every postgrad asks at 2am. Here's the cheat sheet your methodology lecturer never gave you 🧵 (save this)",
+   "First, answer 3 questions:\n→ Are you comparing groups, or looking for a relationship?\n→ How many groups?\n→ Is your data normal? (check before anything else)\n\nYour answers pick the test. Not your friend's thesis.",
+   "Comparing 2 independent groups (e.g. male vs female):\n✅ Normal data → independent samples t-test\n✅ Not normal → Mann-Whitney U",
+   "Comparing 3+ groups (e.g. 3 age bands):\n✅ Normal → one-way ANOVA + post hoc\n✅ Not normal → Kruskal-Wallis\n\nSame people, before vs after?\n✅ Normal → paired samples t-test\n✅ Not normal → Wilcoxon signed-rank",
+   "Looking for a relationship:\n✅ Two continuous variables, normal → Pearson\n✅ Not normal or ranked → Spearman\n✅ Two categorical variables → chi-square\n✅ Predicting an outcome from several factors → multiple regression",
+   "Using a questionnaire? Check reliability first.\n✅ Cronbach's alpha. Around .70 or higher is commonly accepted, but check what your field and supervisor expect.",
+   "Bookmark this before your next supervisor meeting 📌\n\nTomorrow we're launching something that picks the test with you, explains why, and writes it up. Follow so you don't miss it 👀\n\n#thesis #spss #postgraduate"
+  ]
+ }
+}
