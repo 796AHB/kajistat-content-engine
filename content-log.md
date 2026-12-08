@@ -74,3 +74,10 @@ Lesson: never pitch on respondent-recruitment posts; never post a 2nd reply on t
 - 7 Dec ~10:05 MYT: replied to @sofeazaidi.i/post/DgmfLd3GN_w ("Sama-sama! Semoga lancar kutip data 🤍"). Then Threads search for "spss" redirected every Threads page to auth_platform/no_challenge ("Something went wrong"): account checkpoint. Stopped all Threads activity; owner must open Threads and clear it.
 - 7 Dec ~10:10 MYT: Instagram also redirected to auth_platform/lrr_limbo "Try another device to continue" (account recovery, logged out in Chrome). Meta checkpoint on IG + Threads. No follows done on any platform; all activity stopped until the owner recovers the account on his phone.
 | 2026-12-08 | LAUNCH day 4 (Tue): photo "Sign in. Start. / Log masuk. Terus mula." (Google sign-in, nothing to install; hero_laptop dark, EN scheduled, BM reserve) + Threads Chain 3 (BM, Pelancaran; edited: no in-browser data claim, no DM offer) + library V01 (BM) "Bab 4. Selesai." Reserve videos rendered music-only (no VO). Comments not read: 2 Chrome browsers connected, none selected. | Sunny Ukulele v2 (reserve) / library V01 track | dark | laptop (d_rep) |
+
+## 2026-12-08 scheduling (after owner ok; Chrome "Mac's MacBook Pro", connection kept dropping)
+- FB Page photo "Sign in. Start." scheduled 12:00 (confirmed in Planner).
+- Instagram NOT linked in Business Suite ("Connect Instagram") since the 7 Dec lock: IG photo + Reel not scheduled.
+- FB Reel V01: upload started in the composer at ~11:50, then Chrome stopped responding; not scheduled.
+- Threads chain 3, Threads video, TikTok photo + video: not done yet (Chrome unreachable).
+- Comments not read (Chrome unreachable).
