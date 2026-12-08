@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-08",
+ "slug": "Log-Masuk-Terus-Mula",
+ "rotation": "bm-video",
+ "concept": "Launch week day 4 (Tue, LAUNCH DAY): normal daily photo 'Sign in. Start. / Log masuk. Terus mula.' (Google sign-in, nothing to install; EN poster scheduled, BM in reserve); Threads Chain 3 (BM, Pelancaran) from the owner's doc, edited to GUIDE claims (no in-browser data-processing claim, no DM offer); video = library V01 BM 'Bab 4. Selesai.' (VO already in the file). New videos rendered music-only as reserve, not scheduled.",
+ "launch_day": {
+  "video": "library/KajiStat-BM-V01-Bab-4-Selesai.mp4",
+  "library": "V01"
+ },
+ "music": {"track": "Sunny Ukulele", "variant": 2},
+ "bm": {
+  "video": [
+   ["type", 3.0, {"theme": "dark", "lines": [["Log masuk.", 150, "fg", 0.15, "SemiBold"], ["Terus mula.", 150, "grad", 0.8, "SemiBold"]]}],
+   ["device", 5.4, {"theme": "light", "lines": [["Tiada pemasangan.", 88, "fg", 0.1], ["Hanya pelayar web.", 50, "sec", 0.7, "Medium"]], "device": "laptop", "shot": "d_rep.jpg", "s0": 0, "s1": 900, "st": 1.4, "sd": 3.4, "dy": 1120, "size": 1000}],
+   ["type", 2.6, {"theme": "dark", "lines": [["Akaun Google.", 100, "fg", 0.15], ["Itu sahaja yang anda perlukan.", 46, "sec", 0.7, "Medium"]]}]
+  ],
+  "poster": {"template": "hero_laptop", "theme": "dark", "lines": [["Log masuk.", 120, "fg", "SemiBold"], ["Terus mula.", 120, "grad", "SemiBold"]], "sub": "Log masuk dengan Google dan jalankan statistik Bab 4 terus dalam pelayar web. Tiada SPSS untuk dipasang.", "link": "Ketahui lebih lanjut", "shot": "d_rep.jpg", "scroll": 0},
+  "caption_video": "Log masuk. Terus mula.\nLog masuk dengan Google dan jalankan statistik Bab 4 terus dalam pelayar web. Tiada SPSS untuk dipasang.\nLangganan kini dibuka. Link di bio.",
+  "caption_poster": "Log masuk. Terus mula.\nLog masuk dengan Google dan jalankan statistik Bab 4 terus dalam pelayar web. Tiada SPSS untuk dipasang.\nLangganan kini dibuka. Link di bio.",
+  "hashtags": "#KajiStatAI #tesis #bab4 #spss #postgraduatemalaysia"
+ },
+ "en": {
+  "video": [
+   ["type", 3.0, {"theme": "dark", "lines": [["Sign in.", 160, "fg", 0.15, "SemiBold"], ["Start.", 200, "grad", 0.8, "SemiBold"]]}],
+   ["device", 5.4, {"theme": "light", "lines": [["Nothing to install.", 88, "fg", 0.1], ["Just your web browser.", 50, "sec", 0.7, "Medium"]], "device": "laptop", "shot": "d_rep_en.jpg", "s0": 0, "s1": 900, "st": 1.4, "sd": 3.4, "dy": 1120, "size": 1000}],
+   ["type", 2.6, {"theme": "dark", "lines": [["A Google account.", 96, "fg", 0.15], ["That is all you need.", 48, "sec", 0.7, "Medium"]]}]
+  ],
+  "poster": {"template": "hero_laptop", "theme": "dark", "lines": [["Sign in.", 130, "fg", "SemiBold"], ["Start.", 130, "grad", "SemiBold"]], "sub": "Sign in with Google and run your Chapter 4 statistics right in the browser. No SPSS to install.", "link": "Learn more", "shot": "d_rep_en.jpg", "scroll": 0},
+  "caption_video": "Sign in. Start.\nSign in with Google and run your Chapter 4 statistics right in the browser. No SPSS to install.\nSubscriptions now open. Link in bio.",
+  "caption_poster": "Sign in. Start.\nSign in with Google and run your Chapter 4 statistics right in the browser. No SPSS to install.\nSubscriptions now open. Link in bio.",
+  "hashtags": "#KajiStatAI #thesis #chapter4 #spss #postgraduatemalaysia"
+ },
+ "threads_video_hook": "Bab 4. Selesai. Hari ini kami lancarkan. (suara AI)",
+ "threads": {
+  "lang": "bm",
+  "posts": [
+   "Ingat \"Bab 4 kau. Masih kosong?\" minggu ni? 👀\n\nHari ni kami dedahkan apa yang kami bina.\n\nKajiStat AI. Bab 4. Selesai. 🧵",
+   "Kami bina ni untuk 3 jenis orang:\n→ Yang tak reti SPSS\n→ Yang reti, tapi tak ada masa\n→ Yang dah kejar tarikh hantar\n\nKalau salah satu tu kau, teruskan baca.",
+   "Cara dia berfungsi, 4 langkah:\n\n1. Tajuk: masukkan tajuk dan soalan kajian kau\n2. Data: muat naik fail Excel atau CSV kau\n3. Analisis: sistem cadangkan ujian yang sesuai, siap dengan sebabnya\n4. Laporan: dapatan siap ditulis, jadual dalam format APA 7",
+   "Bukan sekadar nombor. Setiap ujian datang dengan penjelasan kenapa ia dipilih, supaya kau boleh pertahankan masa viva.\n\nUjian-t, ANOVA, Pearson, regresi, Cronbach's alpha dan banyak lagi. Tanpa kod.",
+   "Tiada SPSS untuk dipasang. Log masuk dengan Google, semua berjalan dalam pelayar web.\n\nLaporan boleh dimuat turun terus sebagai fail Word (.docx) atau PDF, dalam BM atau English. Siap dengan rangka Bab 5 untuk kau lengkapkan.",
+   "Satu perkara penting: KajiStat bukan untuk menggantikan pemahaman kau. Semak setiap nombor, tulis semula dapatan dalam gaya kau sendiri, dan ikut polisi universiti tentang penggunaan alat AI.\n\nIa bantu kau sampai ke situ lebih cepat.",
+   "Langganan kini dibuka. Link di bio @kajistatai 🔗\n\nSimpan thread ni, dan tag kawan yang tengah siapkan Bab 4 👇\n\n#tesis #bab4 #spss #postgraduatemalaysia"
+  ]
+ }
+}
