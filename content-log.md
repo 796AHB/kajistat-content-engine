@@ -78,6 +78,8 @@ Lesson: never pitch on respondent-recruitment posts; never post a 2nd reply on t
 ## 2026-12-08 scheduling (after owner ok; Chrome "Mac's MacBook Pro", connection kept dropping)
 - FB Page photo "Sign in. Start." scheduled 12:00 (confirmed in Planner).
 - Instagram NOT linked in Business Suite ("Connect Instagram") since the 7 Dec lock: IG photo + Reel not scheduled.
-- FB Reel V01: upload started in the composer at ~11:50, then Chrome stopped responding; not scheduled.
-- Threads chain 3, Threads video, TikTok photo + video: not done yet (Chrome unreachable).
+- FB Reel V01 scheduled 20:30 (Planner jumped to 20:30 slot after scheduling).
+- TikTok photo posted 12:29 (late; 12:00 slot had passed), sound "Calm Acoustic Guitar" (Acoustic Guitar Zone), Everyone.
+- TikTok video V01 scheduled 20:30, Everyone, AI-generated label on.
+- Threads: logged out in Chrome (no session); chain 3 + Threads video waiting for the owner to sign in.
 - Comments not read (Chrome unreachable).
