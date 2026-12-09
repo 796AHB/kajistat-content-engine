@@ -83,3 +83,4 @@ Lesson: never pitch on respondent-recruitment posts; never post a 2nd reply on t
 - TikTok video V01 scheduled 20:30, Everyone, AI-generated label on.
 - Threads: logged out in Chrome (no session); chain 3 + Threads video waiting for the owner to sign in.
 - Comments not read (Chrome unreachable).
+| 2026-12-09 | Effect size: Signifikan. Tapi sebesar mana? / Significant. But how big? (η², d, r; Cohen benchmarks; posters hero_phone light, BM scheduled) + Threads Chain 4 (EN, APA 7 templates; last post reworded to "drafted from your own data... you review and rewrite") + EN video with VO (4 clips). Not yet posted from 8 Dec: Threads chain 3 + Threads video (Threads logged out), IG photo + Reel (IG unlinked). | Warm Acoustic Guitar v3 | light | phone (b_anova) |
