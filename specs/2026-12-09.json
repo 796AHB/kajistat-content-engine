@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-09",
+ "slug": "Saiz-Kesan",
+ "concept": "Effect size: Signifikan. Tapi sebesar mana? / Significant. But how big? (η², Cohen's d, r with Cohen 1988 benchmarks; ANOVA screen shows η²). Launch week day 5 (Wed): normal photo (BM), Threads Chain 4 (EN, APA 7 templates) from the owner's doc, new daily video (EN VO).",
+ "rotation": "en-video",
+ "music": {"track": "Warm Acoustic Guitar", "variant": 3},
+ "bm": {
+  "video": [
+   ["type", 3.0, {"theme": "light", "lines": [["Signifikan.", 150, "fg", 0.15, "SemiBold"], ["Tapi sebesar mana?", 104, "grad", 0.8, "SemiBold"]]}],
+   ["device", 5.6, {"theme": "dark", "lines": [["Saiz kesan.", 100, "fg", 0.1], ["η², d dan r.", 84, "grad", 0.6]], "device": "phone", "shot": "b_anova.jpg", "s0": 0, "s1": 700, "st": 1.4, "sd": 3.4}],
+   ["type", 2.6, {"theme": "light", "lines": [["Kecil. Sederhana. Besar.", 92, "fg", 0.15], ["Ditafsir ikut penanda aras Cohen.", 46, "sec", 0.7, "Medium"]]}]
+  ],
+  "poster": {"template": "hero_phone", "theme": "light", "lines": [["Signifikan.", 120, "fg", "SemiBold"], ["Sebesar mana?", 120, "grad", "SemiBold"]], "sub": "Setiap ujian disertakan saiz kesan (η², Cohen's d, r) dan tafsirannya, dalam jadual APA 7.", "link": "Ketahui lebih lanjut", "shot": "b_anova.jpg", "scroll": 700},
+  "caption_video": "Signifikan. Tapi sebesar mana?\nKajiStat AI sertakan saiz kesan (η², Cohen's d, r) untuk setiap ujian, ditafsir ikut penanda aras Cohen.\nLangganan kini dibuka. Link di bio.",
+  "caption_poster": "Signifikan. Tapi sebesar mana?\nNilai p beritahu ada kesan atau tidak. Saiz kesan beritahu sebesar mana. KajiStat AI sertakan η², Cohen's d dan r dalam jadual APA 7.\nLangganan kini dibuka. Link di bio.\n\nSignificant. But how big? Effect sizes in every test.",
+  "hashtags": "#KajiStatAI #tesis #bab4 #spss #statistik"
+ },
+ "en": {
+  "video": [
+   ["type", 3.0, {"theme": "light", "lines": [["Significant.", 150, "fg", 0.15, "SemiBold"], ["But how big?", 140, "grad", 0.8, "SemiBold"]]}],
+   ["device", 5.6, {"theme": "dark", "lines": [["Effect size.", 100, "fg", 0.1], ["η², d and r.", 84, "grad", 0.6]], "device": "phone", "shot": "b_anova_en.jpg", "s0": 0, "s1": 700, "st": 1.4, "sd": 3.4}],
+   ["type", 2.6, {"theme": "light", "lines": [["Small. Medium. Large.", 96, "fg", 0.15], ["Read against Cohen's benchmarks.", 46, "sec", 0.7, "Medium"]]}]
+  ],
+  "poster": {"template": "hero_phone", "theme": "light", "lines": [["Significant.", 120, "fg", "SemiBold"], ["How big?", 140, "grad", "SemiBold"]], "sub": "Every test comes with its effect size (η², Cohen's d, r) and what it means, in APA 7 tables.", "link": "Learn more", "shot": "b_anova_en.jpg", "scroll": 700},
+  "caption_video": "Significant. But how big?\nKajiStat AI reports the effect size (η², Cohen's d, r) for every test, read against Cohen's benchmarks.\nSubscriptions now open. Link in bio.",
+  "caption_poster": "Significant. But how big?\nA p-value tells you whether there is an effect. The effect size tells you how big it is. KajiStat AI reports η², Cohen's d and r in APA 7 tables.\nSubscriptions now open. Link in bio.\n\nSignifikan. Tapi sebesar mana? Saiz kesan untuk setiap ujian.",
+  "hashtags": "#KajiStatAI #thesis #chapter4 #spss #statistics"
+ },
+ "vo": {
+  "en": [
+   "Your result is significant. But how big is the effect?",
+   "KajiStat AI reports the effect size for every test. Eta squared, d and r.",
+   "Small, medium or large, read against Cohen benchmarks.",
+   "KajiStat AI. Subscriptions now open. Link in bio."
+  ]
+ },
+ "vo_voice": {"name": "Kore", "emotion": "santai", "speed": 1.0},
+ "threads_video_hook": "Significant. But how big? (AI voice)",
+ "threads": {
+  "lang": "en",
+  "posts": [
+   "You have the SPSS output. Now you stare at it for 3 hours wondering how to write it in Chapter 4 😮‍💨\n\nHere are 3 APA 7 templates. Swap in your numbers and you're done 🧵",
+   "Every result sentence has the same 4 parts:\n1. What you tested\n2. Which test\n3. The statistics\n4. What it means for your research question\n\nMiss #4 and your examiner will ask.",
+   "Independent samples t-test:\n\n\"An independent samples t-test showed that male teachers (M = 3.82, SD = 0.51) reported significantly higher job satisfaction than female teachers (M = 3.54, SD = 0.60), t(198) = 3.56, p < .001, d = 0.50.\"",
+   "One-way ANOVA:\n\n\"A one-way ANOVA found a significant difference in work stress across the three age groups, F(2, 147) = 5.21, p = .007, η² = .07.\"\n\nThen add your post hoc result: which groups actually differed.",
+   "Pearson correlation:\n\n\"There was a moderate, positive and significant relationship between social support and job satisfaction, r(148) = .42, p < .001.\"\n\nRemember: correlation is not causation. Don't write \"caused\" or \"led to\".",
+   "Want these sentences drafted from your own data, in APA 7, in BM or English? Then you review and rewrite them in your own words.\n\nThat's what KajiStat AI does. Subscriptions now open. Link in bio @kajistatai 🔗\n\n#thesis #apa7 #spss"
+  ]
+ }
+}
